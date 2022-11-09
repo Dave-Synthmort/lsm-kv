@@ -15,7 +15,7 @@ fn h(key: &[u8], seed: u32) -> u64 {
 impl Bloom {
     pub fn new(n: usize) -> Self {
         Bloom {
-            bits: vec![0; n + 1],
+            bits: vec![0; (n * 10).div_ceil(8) + 1],
             k: 7,
         }
     }
