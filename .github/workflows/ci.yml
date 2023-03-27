@@ -8,5 +8,6 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy, rustfmt
+      - run: cargo fmt --check
       - run: cargo test --all
       - run: cargo clippy --all-targets -- -D warnings
