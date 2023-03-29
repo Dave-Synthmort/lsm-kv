@@ -1,6 +1,6 @@
 [package]
 name = "lsm-kv"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "Embedded LSM-tree key-value store"
 license = "MIT"
